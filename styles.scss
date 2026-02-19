@@ -1,0 +1,16 @@
+$primary-color: #6f42c1;
+$text-color: #333;
+
+body {
+    color: $text-color;
+
+    header {
+        background-color: $primary-color;
+    }
+
+    button {
+        &:hover {
+            opacity: 0.9;
+        }
+    }
+}
