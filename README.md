@@ -27,5 +27,6 @@ To build a responsive and interactive website while applying modern front-end de
 
 ## 📸 Demo
 A working demo of the project has been shared on LinkedIn as part of the internship submission process.
+https://cognifyz-frontend.vercel.app/
 
 ---
